@@ -1,0 +1,15 @@
+:root {
+    --primarycolor: #4CAF4F;
+    --bgcolor: #F5F7FA;
+
+}
+
+.greenbtn {
+    background-color: var(--primarycolor);
+}
+.bg-grey{
+background-color: var(--bgcolor);
+}
+.text-green{
+    color: var(--primarycolor) ; 
+}
