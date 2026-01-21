@@ -7,9 +7,17 @@
 .greenbtn {
     background-color: var(--primarycolor);
 }
-.bg-grey{
-background-color: var(--bgcolor);
+
+.bg-grey {
+    background-color: var(--bgcolor);
 }
-.text-green{
-    color: var(--primarycolor) ; 
+
+.text-green {
+    color: var(--primarycolor);
+}
+
+@media screen and (min-width:579px) {
+    .minimize {
+        width: 7% !important;
+    }
 }
